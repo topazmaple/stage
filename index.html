@@ -1,0 +1,273 @@
+<p class="x">test</p>
+  indent<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage file download – taniko._.o</title>
+<meta name="description" content="Free TouchDesigner stage file for learning. Follow @taniko._.o on Instagram to unlock the download.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* ---- Primitive tokens (DADS) ---- */
+  :root {
+    --blue-900: #0017c1;
+    --blue-1000: #00118f;
+    --blue-1100: #000071;
+    --blue-50: #e8f1fe;
+    --gray-50: #f2f2f2;
+    --gray-200: #cccccc;
+    --gray-536: #767676;
+    --gray-600: #666666;
+    --gray-800: #333333;
+    --gray-900: #1a1a1a;
+    --white: #ffffff;
+    --green-700: #197a4b;
+    --yellow-300: #ffd43d;
+    --orange-800: #c74700;
+
+    /* ---- Semantic tokens ---- */
+    --color-bg: var(--white);
+    --color-surface: var(--gray-50);
+    --color-text-primary: var(--gray-800);
+    --color-text-heading: var(--gray-900);
+    --color-text-secondary: var(--gray-600);
+    --color-border: var(--gray-200);
+    --color-action: var(--blue-1000);
+    --color-action-hover: var(--blue-900);
+    --color-action-pressed: var(--blue-1100);
+    --color-disabled-bg: var(--gray-200);
+    --color-disabled-text: var(--gray-536);
+    --color-success: var(--green-700);
+    --color-link: var(--blue-1000);
+    --color-link-hover: var(--blue-900);
+    --color-link-active: var(--orange-800);
+
+    --radius-s: 8px;
+    --radius-m: 24px;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-5: 48px;
+
+    --font: "Noto Sans JP", system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text-primary);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.75;
+    letter-spacing: 0.02em;
+  }
+  main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: var(--space-5) var(--space-2) var(--space-5);
+  }
+
+  h1 {
+    margin: 0 0 var(--space-1);
+    color: var(--color-text-heading);
+    font-size: 28px;
+    line-height: 1.5;
+    font-weight: 700;
+  }
+  .lead { margin: 0 0 var(--space-4); color: var(--color-text-secondary); }
+  .ja { display: block; font-size: 14px; line-height: 1.5; color: var(--color-text-secondary); }
+
+  .preview {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 0 0 var(--space-4);
+    border-radius: var(--radius-s);
+    background: #050a2a;
+    object-fit: cover;
+  }
+
+  /* ---- Steps ---- */
+  ol.steps { list-style: none; margin: 0 0 var(--space-4); padding: 0; }
+  .step {
+    margin: 0 0 var(--space-2);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-m);
+  }
+  .step h2 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    margin: 0 0 var(--space-2);
+    color: var(--color-text-heading);
+    font-size: 20px;
+    line-height: 1.5;
+  }
+  .num {
+    display: inline-grid;
+    place-items: center;
+    width: 32px; height: 32px;
+    border-radius: 9999px;
+    background: var(--blue-50);
+    color: var(--color-action);
+    font-size: 16px;
+    flex: none;
+  }
+  .step.done .num { background: var(--color-success); color: var(--white); }
+  .status { margin: var(--space-1) 0 0; font-size: 14px; line-height: 1.5; color: var(--color-success); }
+  .status[hidden] { display: none; }
+
+  /* ---- Buttons ---- */
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px var(--space-3);
+    border: 2px solid transparent;
+    border-radius: var(--radius-s);
+    font: inherit;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .btn-primary { background: var(--color-action); color: var(--white); }
+  .btn-primary:hover { background: var(--color-action-hover); text-decoration: underline; }
+  .btn-primary:active { background: var(--color-action-pressed); }
+  .btn-secondary { background: var(--white); color: var(--color-action); border-color: var(--color-action); }
+  .btn-secondary:hover { background: var(--blue-50); color: var(--color-action-hover); border-color: var(--color-action-hover); text-decoration: underline; }
+  .btn-secondary:active { background: var(--blue-50); color: var(--color-action-pressed); }
+  .btn[aria-disabled="true"] {
+    background: var(--color-disabled-bg);
+    color: var(--color-disabled-text);
+    border-color: transparent;
+    cursor: not-allowed;
+    text-decoration: none;
+  }
+  .btn:focus-visible, a:focus-visible {
+    outline: 4px solid var(--gray-900);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--yellow-300);
+  }
+  .hint { margin: var(--space-1) 0 0; font-size: 14px; line-height: 1.5; color: var(--color-text-secondary); }
+
+  /* ---- Terms ---- */
+  .terms {
+    padding: var(--space-3);
+    border-radius: var(--radius-m);
+    background: var(--color-surface);
+  }
+  .terms h2 { margin: 0 0 var(--space-1); color: var(--color-text-heading); font-size: 18px; line-height: 1.5; }
+  .terms ul { margin: 0; padding-left: 1.25em; }
+  .terms p { margin: var(--space-2) 0 0; }
+
+  a { color: var(--color-link); }
+  a:hover { color: var(--color-link-hover); }
+  a:active { color: var(--color-link-active); }
+
+  footer { margin-top: var(--space-4); font-size: 14px; line-height: 1.5; color: var(--color-text-secondary); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Audio-reactive stage – free file</h1>
+  <p class="lead">
+    Blender → FBX → TouchDesigner. Kick, snare and hi-hat drive the lights.
+    <span class="ja">Blenderで作ったステージを、TouchDesignerで音に合わせて光らせたファイルです。</span>
+  </p>
+
+  <ol class="steps">
+    <li class="step" id="step-follow">
+      <h2><span class="num" aria-hidden="true">1</span>Follow me on Instagram</h2>
+      <a class="btn btn-secondary" id="follow-btn"
+         href="https://www.instagram.com/taniko._.o/" target="_blank" rel="noopener">
+        Open @taniko._.o
+      </a>
+      <p class="hint">
+        Follow, then come back to this page.
+        <span class="ja">フォローしたら、このページに戻ってきてください。</span>
+      </p>
+      <p class="status" id="follow-status" hidden>Thanks for following! / フォローありがとう！</p>
+    </li>
+
+    <li class="step" id="step-download">
+      <h2><span class="num" aria-hidden="true">2</span>Download the file</h2>
+      <a class="btn btn-primary" id="download-btn" href="#" aria-disabled="true"
+         aria-describedby="download-hint">
+        Download (.zip)
+      </a>
+      <p class="hint" id="download-hint">
+        Unlocks after step 1.
+        <span class="ja">1のあとに押せるようになります。</span>
+      </p>
+    </li>
+  </ol>
+
+  <noscript>
+    <p>This page needs JavaScript. You can also DM <a href="https://www.instagram.com/taniko._.o/">@taniko._.o</a> "STAGE" on Instagram to get the file.</p>
+  </noscript>
+
+  <section class="terms" aria-labelledby="terms-title">
+    <h2 id="terms-title">For learning only / 学習用です</h2>
+    <ul>
+      <li>Please don't share, sell, or use the model or the file in your own work.</li>
+      <li>Try making your own stage in Blender and rebuild it the same way!</li>
+    </ul>
+    <p class="ja">再配布・販売、モデルやファイルをそのまま作品に使うことは禁止です。自分でBlenderなどで素材を作って、同じように作ってみてください！</p>
+    <p>If you post something inspired by this, tag me <a href="https://www.instagram.com/taniko._.o/">@taniko._.o</a> – I'd love to see it ✨</p>
+  </section>
+
+  <footer>© taniko._.o</footer>
+</main>
+
+<script>
+  // ここに Dropbox などの zip の共有リンクを入れる（末尾を dl=1 にすると直接ダウンロードになる）
+  const DOWNLOAD_URL = "";
+
+  const KEY = "stage-follow-clicked";
+  const followBtn = document.getElementById("follow-btn");
+  const followStep = document.getElementById("step-follow");
+  const followStatus = document.getElementById("follow-status");
+  const dlBtn = document.getElementById("download-btn");
+  const dlHint = document.getElementById("download-hint");
+
+  function store(get, value) {
+    try { return get ? localStorage.getItem(KEY) : localStorage.setItem(KEY, value); }
+    catch (e) { return null; }
+  }
+
+  function unlock() {
+    followStep.classList.add("done");
+    followStatus.hidden = false;
+    if (!DOWNLOAD_URL) {
+      dlHint.textContent = "The file will be ready soon. / ファイルは準備中です。";
+      return;
+    }
+    dlBtn.href = DOWNLOAD_URL;
+    dlBtn.removeAttribute("aria-disabled");
+    dlHint.textContent = "Ready! / ダウンロードできます。";
+  }
+
+  dlBtn.addEventListener("click", (e) => {
+    if (dlBtn.getAttribute("aria-disabled") === "true") e.preventDefault();
+  });
+
+  followBtn.addEventListener("click", () => {
+    store(false, "1");
+    // Instagram のアプリ内ブラウザでは同じ画面で開くことがあるので、少し待ってから開ける
+    setTimeout(unlock, 3000);
+  });
+
+  if (store(true) === "1") unlock();
+</script>
+</body>
+</html>
